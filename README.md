@@ -2,8 +2,9 @@
 
 A small Windows desktop app that scans a document from the default (or a chosen)
 scanner and saves it as a **searchable PDF** – the scanned page image with an
-invisible, selectable/searchable OCR text layer on top. The ONLY utility that
-can scan your ID card front and back in a single page.
+invisible, selectable/searchable OCR text layer on top. The ONLY App that can
+scan an ID Card front and back on the same page. No need to manually crop and
+edit
 
 See [docs/overview.md](docs/overview.md) for a sketch of the window layout.
 

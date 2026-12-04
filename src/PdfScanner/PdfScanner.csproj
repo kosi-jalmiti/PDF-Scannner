@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>PdfScanner</AssemblyName>
+    <RootNamespace>PdfScanner</RootNamespace>
+    <Product>PDF Scanner</Product>
+    <Company>PDF Scanner</Company>
+    <Description>Scan a document from the default scanner and save it as a searchable (OCR) PDF.</Description>
+    <Version>1.1.1</Version>
+    <!-- Tesseract's native libraries are 64-bit only: always emit an x64 binary,
+         regardless of the (Any CPU) solution platform. -->
+    <PlatformTarget>x64</PlatformTarget>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>Assets\icon.ico</ApplicationIcon>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Tesseract" Version="5.2.0" />
+    <PackageReference Include="PdfSharp" Version="6.1.1" />
+    <PackageReference Include="Docnet.Core" Version="2.6.0" />
+  </ItemGroup>
+
+  <!--
+    Bundle the Tesseract language data / PDF font next to the executable.
+    (The Tesseract package copies its own native x64\ DLLs via its build targets.)
+  -->
+  <ItemGroup>
+    <None Include="$(MSBuildProjectDirectory)\..\..\tessdata\**\*">
+      <Link>tessdata\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
