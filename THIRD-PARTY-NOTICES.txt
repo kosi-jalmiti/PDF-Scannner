@@ -1,0 +1,30 @@
+PDF Scanner bundles the following third-party components as part of its
+installed files. This does not change the license of PDF Scanner itself;
+it is provided so the licenses of the redistributed components are visible.
+
+--------------------------------------------------------------------------
+Tesseract OCR engine (tesseract50.dll) and its wrapper "Tesseract" (NuGet)
+  https://github.com/tesseract-ocr/tesseract
+  https://github.com/charlesw/tesseract
+  License: Apache License 2.0
+
+Leptonica (leptonica-*.dll, used by Tesseract)
+  https://github.com/DanBloomberg/leptonica
+  License: BSD 2-Clause
+
+Tesseract OCR trained data (tessdata/*.traineddata)
+  https://github.com/tesseract-ocr/tessdata_fast
+  License: Apache License 2.0
+
+PDFium and the "Docnet.Core" wrapper (pdfium.dll, used to import PDF pages)
+  https://pdfium.googlesource.com/pdfium/
+  https://github.com/GowenGit/docnet
+  License: Apache License 2.0 / BSD-3-Clause (PDFium, dual-licensed),
+           MIT (Docnet.Core)
+
+PdfSharp (PdfSharp*.dll, used to write PDF files)
+  https://github.com/empira/PDFsharp
+  License: MIT
+
+--------------------------------------------------------------------------
+Full license texts are available from the project links above.

@@ -1,0 +1,25 @@
+## .NET build output
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## Installer build output (regenerate with installer/build-installer.ps1)
+/publish/
+/dist/
+## Release archives (regenerate with: make package)
+/release/
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## Test / scratch output
+*.pdf
+!docs/**/*.pdf
+TestResults/
+
+## OS
+Thumbs.db
+.DS_Store
